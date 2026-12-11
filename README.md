@@ -80,3 +80,17 @@ Map<String, List<Post>> postsByUser = postRepo.findByUserIdIn(ids)
 ### Detect N+1 in dev
 Enable Hibernate statistics and watch for `PrepareStatement` count exceeding expected.
 We also have an `@NPlusOneDetector` aspect — look for it in `dev` profile logs.
+
+
+## Examples
+
+Check out the `examples/` directory for real-world usage:
+
+| Example | Description |
+|---------|-------------|
+| [basic-client](examples/basic-client) | Minimal REST client usage |
+| [spring-boot](examples/spring-boot) | Full Spring Boot integration |
+| [batch-processor](examples/batch-processor) | Async processing with queues |
+| [kubernetes](examples/kubernetes) | Helm chart + manifests |
+
+All examples are runnable: `cd examples/<dir> && ./mvnw spring-boot:run`
